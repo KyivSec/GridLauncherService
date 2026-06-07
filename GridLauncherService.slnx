@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GridLauncherService/GridLauncherService.csproj" />
+  <Project Path="GridLauncherService.Tests/GridLauncherService.Tests.csproj" />
+</Solution>

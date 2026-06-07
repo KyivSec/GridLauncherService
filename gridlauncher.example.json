@@ -1,0 +1,7 @@
+{
+  "token": "change-me",
+  "clients": [
+    { "name": "PC01", "url": "http://192.168.1.101:5199" },
+    { "name": "PC02", "url": "http://192.168.1.102:5199" }
+  ]
+}
